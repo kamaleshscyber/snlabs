@@ -2,6 +2,9 @@ import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import VaptSec from "@/components/VaptSection"
 import Team from "@/components/TeamSection"
+import Project from "@/components/Project"
+import Contact from "@/components/Contact"
+import Footer from "@/components/Footer"
 
 export default function Home() {
   return (
@@ -72,7 +75,11 @@ export default function Home() {
     
     <Team></Team>
 
+    <Project></Project>
 
+    <Contact></Contact>
+
+    <Footer></Footer>
     </>
   );
 }
