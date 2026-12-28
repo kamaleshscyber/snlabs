@@ -21,7 +21,7 @@ export default function Navbar() {
         <Link
           href="#hero"
           onClick={closeMenu}
-          className="font-heading text-sm font-semibold tracking-wider text-foreground uppercase"
+          className="font-sans text-sm font-semibold tracking-wider text-foreground uppercase"
         >
           SN Cyber Labs
         </Link>

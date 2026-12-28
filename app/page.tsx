@@ -1,8 +1,11 @@
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
+import VaptSec from "@/components/VaptSection"
+import Team from "@/components/TeamSection"
 
 export default function Home() {
   return (
+    <>
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
 
@@ -64,5 +67,12 @@ export default function Home() {
         </section>
       </main>
     </div>
+
+    <VaptSec></VaptSec>
+    
+    <Team></Team>
+
+
+    </>
   );
 }
