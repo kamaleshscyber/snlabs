@@ -1,48 +1,39 @@
-
 import type { Metadata } from "next";
 import { Space_Grotesk, IBM_Plex_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
   subsets: ["latin"],
-  display: "swap",
+  variable: "--font-space-grotesk",
 });
 
 const ibmPlexSans = IBM_Plex_Sans({
-  variable: "--font-ibm-plex-sans",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
+  weight: ["400", "500", "600"],
+  variable: "--font-ibm-plex-sans",
 });
 
 const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
   subsets: ["latin"],
-  display: "swap",
+  variable: "--font-geist-mono",
 });
 
 export const metadata: Metadata = {
   title: "SN Cyber Labs",
-  description: "Security, research and technology.",
+  description: "Cybersecurity research,Vulnerability testing and Penetration testing.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html
       lang="en"
-      className={`
-        ${spaceGrotesk.variable}
-        ${ibmPlexSans.variable}
-        ${geistMono.variable}
-        h-full antialiased
-      `}
+      className={`${spaceGrotesk.variable} ${ibmPlexSans.variable} ${geistMono.variable}`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="antialiased selection:bg-accent/30 selection:text-foreground">
         {children}
       </body>
     </html>
