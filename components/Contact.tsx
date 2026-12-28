@@ -3,9 +3,9 @@
 import { useState } from "react";
 import { Check, Copy, ArrowUpRight, MessageCircle, Mail } from "lucide-react";
 
-const EMAIL = "contact@sncyberlabs.in";
+const EMAIL = "kamaleshscyber@gmail.com";
 // Replace with your team's real WhatsApp number (country code + number, no + or spaces)
-const WHATSAPP_NUMBER = "919876543210";
+const WHATSAPP_NUMBER = "919566197003";
 
 const TOPICS = [
   "Test a web app or API",
@@ -97,7 +97,7 @@ Topic: ${topic}${note.trim() ? `\n\n${note.trim()}` : ""}`;
                 Email <ArrowUpRight size={14} />
               </a>
               <a
-                href="https://linkedin.com"
+                href="http://www.linkedin.com/in/sn-cyberlabs-008299330"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 transition-colors hover:text-foreground"

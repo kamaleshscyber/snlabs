@@ -1,9 +1,9 @@
 import { ArrowUpRight } from "lucide-react";
 
 const SOCIALS = [
-  { label: "GitHub", href: "https://github.com/your-org" },
-  { label: "X / Twitter", href: "https://x.com/your-handle" },
-  { label: "LinkedIn", href: "https://linkedin.com/company/your-company" },
+  { label: "GitHub", href: "https://github.com/sncyberlabs2026" },
+  { label: "X / Twitter", href: "https://x.com/SNCYBERLABs" },
+  { label: "LinkedIn", href: "http://www.linkedin.com/in/sn-cyberlabs-008299330" },
 ];
 
 export default function Footer() {
@@ -23,7 +23,7 @@ export default function Footer() {
               href="mailto:contact@sncyberlabs.in"
               className="block font-mono text-xs text-muted transition-colors hover:text-foreground"
             >
-              contact@sncyberlabs.in
+              kamaleshscyber@gmail.com
             </a>
           </div>
 

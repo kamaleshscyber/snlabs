@@ -1,1 +1,0 @@
-Convert webp - ffmpeg -i hero-laptop.png -frames:v 1 -c:v libwebp -lossless 0 -quality 100 -compression_level 6 -preset picture hero-laptop.webp

@@ -1,0 +1,3 @@
+Convert webp - ffmpeg -i hero-laptop.png -frames:v 1 -c:v libwebp -lossless 0 -quality 100 -compression_level 6 -preset picture hero-laptop.webp
+
+to convert all team - Get-ChildItem -Filter *.jpg | ForEach-Object { $out = "$($_.BaseName).webp"; ffmpeg -i $_.FullName -vf "crop='min(iw,ih)':'min(iw,ih)',scale=400:400" -quality 80 -compression_level 6 $out -y; if ($LASTEXITCODE -eq 0 -and (Test-Path $out)) { Remove-Item $_.FullName } }
