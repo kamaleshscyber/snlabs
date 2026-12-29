@@ -44,6 +44,9 @@ export default function Home() {
               <h1 className="font-heading text-4xl font-medium tracking-tight text-foreground drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]  sm:text-6xl">
                 Practical security, built from first principles.
               </h1>
+              {/* It did not click for me so
+               I just commented it It looks kinda ugly in Mobile
+                If you think you can fix it go ahead*/}
 
               {/* <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">
                 SN Cyber Labs is an independent cybersecurity team focused on
