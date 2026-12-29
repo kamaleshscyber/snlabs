@@ -41,7 +41,7 @@ export default function Home() {
           {/* Foreground Content */}
           <div className="relative z-10 mx-auto w-full max-w-6xl px-6 py-24">
             <div className="max-w-lg">
-              <h1 className="font-heading text-4xl font-medium tracking-tight text-foreground drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)] [-webkit-text-stroke:0.5px_rgba(11,13,15,0.85)] sm:text-6xl">
+              <h1 className="font-heading text-4xl font-medium tracking-tight text-foreground drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]  sm:text-6xl">
                 Practical security, built from first principles.
               </h1>
 
@@ -60,7 +60,7 @@ export default function Home() {
                 </a>
                 <a
                   href="#contact"
-                  className="border border-border px-6 py-3 text-sm font-medium text-foreground transition-colors hover:border-accent hover:bg-surface"
+                  className="border border-border bg-surface/60 px-6 py-3 text-sm font-medium text-foreground transition-colors hover:border-accent hover:bg-surface"
                 >
                   Get in touch
                 </a>
